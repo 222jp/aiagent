@@ -4,7 +4,7 @@
 
 This agent utilizes the Google Gemini LLM.
 
-It is able to read python code, make fixes, and save updates accordingly.
+It is able to read Python code, make fixes, and save updates accordingly.
 
 ## Agent Operations
 - List files and directories
